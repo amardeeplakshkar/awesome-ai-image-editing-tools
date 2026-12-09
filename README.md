@@ -1,2 +1,60 @@
-# awesome-ai-image-editing-tools
-A curated list of AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more models, editors and cleanup tools for editing images with AI
+# 🎨 Awesome AI Image Editing Tools
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
+
+A curated list of AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI.
+
+## Why This List
+
+AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 20 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- AI Image Editing Models
+- AI Image Editors and Workflows
+- Cleanup, Upscale and Restore
+- Contributing
+- License
+
+## AI Image Editing Models
+
+| Tool | What it does |
+| --- | --- |
+| [Nano Banana](https://deepmind.google/models/nano-banana/) | Google DeepMind image generation and editing models built on Gemini, for precise edits with a prompt. |
+| [GPT Image](https://developers.openai.com/api/docs/guides/image-generation) | OpenAI image models for generating and editing images, including multi-turn edits and masked inpainting. |
+| [FLUX Kontext](https://bfl.ai/models/flux-kontext) | Black Forest Labs in-context image editing model for targeted local edits and character consistency. |
+| [Qwen Image Edit](https://github.com/QwenLM/Qwen-Image) | Qwen image model with precise image editing, including text, object and style changes. |
+| [Seedream](https://seed.bytedance.com/en/seedream4_0) | ByteDance model that integrates image generation and prompt-based image editing in one workflow. |
+| [Recraft](https://www.recraft.ai/) | AI design tool for generating and editing images, vectors and mockups, with a photo editor. |
+| [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Adobe generative AI for generating and editing images, including expand, remove object and upscale tools. |
+
+## AI Image Editors and Workflows
+
+| Tool | What it does |
+| --- | --- |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based editor and workflow engine for image editing, inpainting, outpainting, masks and compositing. |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative studio with a unified canvas, inpainting, outpainting and node-based workflows. |
+| [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | Krita plugin for AI inpainting, outpainting, live painting and background removal inside the editor. |
+| [infinite-canvas](https://github.com/basketikun/infinite-canvas) | Open-source infinite canvas workbench with AI image generation, reference image editing and canvas workflows. |
+| [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hosted studio for image generation and image-to-image editing models, with a workflow builder. |
+| [Compositor](https://github.com/robbietilton/Compositor) | Mac image editor that AI agents can control, with layers, masks, selections and content-aware fill. |
+| [Canva](https://www.canva.com/features/ai-photo-editing/) | AI photo editor to rework images, erase unwanted objects and remove backgrounds in a design workflow. |
+
+## Cleanup, Upscale and Restore
+
+| Tool | What it does |
+| --- | --- |
+| [rembg](https://github.com/danielgatis/rembg) | Tool to remove image backgrounds, usable as a command line tool, library, server or Docker image. |
+| [Upscayl](https://github.com/upscayl/upscayl) | Open-source desktop AI image upscaler to enlarge and enhance low-resolution images locally. |
+| [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Practical algorithms for general image and video restoration, including upscaling and enhancement. |
+| [GFPGAN](https://github.com/TencentARC/GFPGAN) | Practical algorithms for real-world face restoration, enhancing faces in photos and videos. |
+| [Segment Anything](https://github.com/facebookresearch/segment-anything) | Model that creates segmentation masks from point or box prompts, for precise selections in editing. |
+| [CodeFormer](https://github.com/sczhou/CodeFormer) | Face restoration model for old photos and AI-generated faces, with colourisation and inpainting support. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only AI image editing tools.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
