@@ -1,12 +1,12 @@
 # 🎨 Awesome AI Image Editing Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-21-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
 
 A curated list of AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI.
 
 ## Why This List
 
-AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 20 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
+AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 21 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -27,6 +27,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Seedream](https://seed.bytedance.com/en/seedream4_0) | ByteDance model that integrates image generation and prompt-based image editing in one workflow. |
 | [Recraft](https://www.recraft.ai/) | AI design tool for generating and editing images, vectors and mockups, with a photo editor. |
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Adobe generative AI for generating and editing images, including expand, remove object and upscale tools. |
+| [Ideogram 4.6 Dev](https://ideogram.ai/models/4.6-dev/) | Open-weights image editing model you run on your own GPU, free for businesses under $1M a year, for precise one-instruction edits. |
 
 ## AI Image Editors and Workflows
 
