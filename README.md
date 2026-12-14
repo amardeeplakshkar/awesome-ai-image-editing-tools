@@ -1,12 +1,12 @@
 # 🎨 Awesome AI Image Editing Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
 
 A curated list of AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI.
 
 ## Why This List
 
-AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 23 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
+AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 24 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -41,6 +41,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Compositor](https://github.com/robbietilton/Compositor) | Mac image editor that AI agents can control, with layers, masks, selections and content-aware fill. |
 | [Canva](https://www.canva.com/features/ai-photo-editing/) | AI photo editor to rework images, erase unwanted objects and remove backgrounds in a design workflow. |
 | [JiffyPic](https://jiffypic.com/) | Free browser photo editor that changes outfits or hair color, removes people and objects, and restores old photos from one sentence, no sign-up. |
+| [Scumble](https://github.com/scumble-app/scumble) | Free open-source desktop editor for AI inpainting and layered edits through your own ComfyUI or model API keys, with PSD export. |
 
 ## Cleanup, Upscale and Restore
 
