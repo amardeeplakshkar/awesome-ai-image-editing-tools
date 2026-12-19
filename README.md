@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
 
-A curated list of AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI.
+A curated list of 24 AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,11 +10,12 @@ AI image editing moved from generating a whole new picture to fixing the one you
 
 ## Contents
 
-- AI Image Editing Models
-- AI Image Editors and Workflows
-- Cleanup, Upscale and Restore
-- Contributing
-- License
+- [AI Image Editing Models (8)](#ai-image-editing-models)
+- [AI Image Editors and Workflows (9)](#ai-image-editors-and-workflows)
+- [Cleanup, Upscale and Restore (7)](#cleanup-upscale-and-restore)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## AI Image Editing Models
 
@@ -54,6 +55,19 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | Model that creates segmentation masks from point or box prompts, for precise selections in editing. |
 | [CodeFormer](https://github.com/sczhou/CodeFormer) | Face restoration model for old photos and AI-generated faces, with colourisation and inpainting support. |
 | [RePixel](https://github.com/juansebsol/re-pixel) | Open-source desktop AI image upscaler and restoration app in Rust that runs locally with six models, no account or subscription. |
+
+## Related Lists
+
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons, fonts and illustrations
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents and automation agents
+- [Awesome AI Diagram Tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram generators and diagram-as-code tools
+- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - tools that let coding agents make and edit videos
+- [Awesome AI Game Agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - AI game agents and AI game studios
+- [Awesome AI Agent 3D Tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - text-to-3D and CAD tools for AI agents
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI tools for AI agents
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free online tools with no account
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
 
 ## Contributing
 
