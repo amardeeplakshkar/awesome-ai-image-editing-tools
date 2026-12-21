@@ -44,6 +44,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [JiffyPic](https://jiffypic.com/) | Free browser photo editor that changes outfits or hair color, removes people and objects, and restores old photos from one sentence, no sign-up. |
 | [Scumble](https://github.com/scumble-app/scumble) | Free open-source desktop editor for AI inpainting and layered edits through your own ComfyUI or model API keys, with PSD export. |
 | [PhotoAgent](https://github.com/mdyao/PhotoAgent) | Open-source photo-editing agent that plans multi-step edits with a vision model and routes each step to local or hosted editors. |
+| [Seedream Layer Decomposition MCP](https://github.com/AceDataCloud/SeedreamMCP) | Splits an existing image into a base image and positioned, editable layers through a metered API. |
 
 ## Cleanup, Upscale and Restore
 
