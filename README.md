@@ -1,17 +1,17 @@
 # 🎨 Awesome AI Image Editing Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
 
-A curated list of 26 AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI. Every entry is verified before listing.
+A curated list of 27 AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI. Every entry is verified before listing.
 
 ## Why This List
 
-AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 26 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
+AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 27 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [AI Image Editing Models (8)](#ai-image-editing-models)
-- [AI Image Editors and Workflows (11)](#ai-image-editors-and-workflows)
+- [AI Image Editors and Workflows (12)](#ai-image-editors-and-workflows)
 - [Cleanup, Upscale and Restore (7)](#cleanup-upscale-and-restore)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -57,6 +57,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | Model that creates segmentation masks from point or box prompts, for precise selections in editing. |
 | [CodeFormer](https://github.com/sczhou/CodeFormer) | Face restoration model for old photos and AI-generated faces, with colourisation and inpainting support. |
 | [RePixel](https://github.com/juansebsol/re-pixel) | Open-source desktop AI image upscaler and restoration app in Rust that runs locally with six models, no account or subscription. |
+| [pedit](https://github.com/metiutek/editorimage-ai) | Free open-source layered photo editor with generative fill, background removal and upscaling, driven by words through 82 MCP tools for Claude Code, Cursor and Codex. |
 
 ## Related Lists
 
