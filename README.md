@@ -45,6 +45,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Scumble](https://github.com/scumble-app/scumble) | Free open-source desktop editor for AI inpainting and layered edits through your own ComfyUI or model API keys, with PSD export. |
 | [PhotoAgent](https://github.com/mdyao/PhotoAgent) | Open-source photo-editing agent that plans multi-step edits with a vision model and routes each step to local or hosted editors. |
 | [ChatGPT Images](https://chatgpt.com) | ChatGPT's built-in image editor (Images 2.6) that creates images from a prompt and edits uploaded photos by description, with spot comments, background removal and GIFs, free plan included with a daily limit. |
+| [pedit](https://github.com/metiutek/editorimage-ai) | Free open-source layered photo editor with generative fill, background removal and upscaling, driven by words through 82 MCP tools for Claude Code, Cursor and Codex. |
 
 ## Cleanup, Upscale and Restore
 
@@ -57,7 +58,6 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | Model that creates segmentation masks from point or box prompts, for precise selections in editing. |
 | [CodeFormer](https://github.com/sczhou/CodeFormer) | Face restoration model for old photos and AI-generated faces, with colourisation and inpainting support. |
 | [RePixel](https://github.com/juansebsol/re-pixel) | Open-source desktop AI image upscaler and restoration app in Rust that runs locally with six models, no account or subscription. |
-| [pedit](https://github.com/metiutek/editorimage-ai) | Free open-source layered photo editor with generative fill, background removal and upscaling, driven by words through 82 MCP tools for Claude Code, Cursor and Codex. |
 
 ## Related Lists
 
