@@ -48,6 +48,7 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [pedit](https://github.com/metiutek/editorimage-ai) | Free open-source layered photo editor with generative fill, background removal and upscaling, driven by words through 82 MCP tools for Claude Code, Cursor and Codex. |
 | [Imagedify](https://imagedify.com/) | Browser AI image studio for prompt edits, outpainting, background removal and product photos, free plan with 5 credits a day, free outputs watermarked |
 | [Aura Effects](https://auraeffects.com/) | Add a glowing aura outline to a photo or generate 2K aura wallpapers from a prompt - 8 free wallpapers, 1 generated image a day, no sign-up |
+| [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/#split) | Free Windows tool that splits a flat AI image into an editable PSD with movable subjects, OCR text layers and an estimated background. |
 
 ## Cleanup, Upscale and Restore
 
