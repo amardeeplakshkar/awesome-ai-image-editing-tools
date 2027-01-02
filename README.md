@@ -1,17 +1,17 @@
 # 🎨 Awesome AI Image Editing Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools)
 
-A curated list of 30 AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI. Every entry is verified before listing.
+A curated list of 32 AI image editing tools - Nano Banana, GPT Image, FLUX Kontext, ComfyUI and more AI models, editors and cleanup tools for editing, retouching and enhancing images with AI. Every entry is verified before listing.
 
 ## Why This List
 
-AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 30 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
+AI image editing moved from generating a whole new picture to fixing the one you have - changing text, swapping backgrounds, removing objects and keeping everything else untouched. This list keeps it simple: 32 AI image editing tools, covering the editing models, the editors and workflows, and the cleanup, upscale and restore tools. Prompt galleries and image generation-only tools do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [AI Image Editing Models (8)](#ai-image-editing-models)
-- [AI Image Editors and Workflows (15)](#ai-image-editors-and-workflows)
+- [AI Image Editors and Workflows (17)](#ai-image-editors-and-workflows)
 - [Cleanup, Upscale and Restore (7)](#cleanup-upscale-and-restore)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -49,6 +49,8 @@ AI image editing moved from generating a whole new picture to fixing the one you
 | [Imagedify](https://imagedify.com/) | Browser AI image studio for prompt edits, outpainting, background removal and product photos, free plan with 5 credits a day, free outputs watermarked |
 | [Aura Effects](https://auraeffects.com/) | Add a glowing aura outline to a photo or generate 2K aura wallpapers from a prompt - 8 free wallpapers, 1 generated image a day, no sign-up |
 | [Superstorm PSD](https://huanghe0932-rgb.github.io/superstorm-psd/#split) | Free Windows tool that splits a flat AI image into an editable PSD with movable subjects, OCR text layers and an estimated background. |
+| [Photopiya](https://photopiya.com/) | Free browser AI photo editor with WebGPU speed, full layered PSD support, AI filters and retouching, no account, no ads and no watermark |
+| [Unsloth Creative Studio](https://unsloth.ai/creative) | Free open-source local studio that generates and edits images with FLUX.3 and Qwen-Image 2.1, circle part of a picture and describe the change, no subscription, runs on your own computer |
 
 ## Cleanup, Upscale and Restore
 
