@@ -64,16 +64,16 @@ AI image editing moved from generating a whole new picture to fixing the one you
 
 ## Related Lists
 
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons, fonts and illustrations
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents and automation agents
-- [Awesome AI Diagram Tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram generators and diagram-as-code tools
-- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - tools that let coding agents make and edit videos
-- [Awesome AI Game Agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - AI game agents and AI game studios
-- [Awesome AI Agent 3D Tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - text-to-3D and CAD tools for AI agents
-- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI tools for AI agents
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free online tools with no account
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 82 free AI tools
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 51 free design resources
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 53 AI coding agents
+- [Awesome AI Diagram Tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - 50 AI diagram tools
+- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 70 tools that let coding agents make videos
+- [Awesome AI Game Agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - 31 AI game agents
+- [Awesome AI Agent 3D Tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - 50 text-to-3D and CAD tools for AI agents
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 228 free online tools with no sign-up
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 105 free developer tools
 
 ## Contributing
 
